@@ -9,6 +9,14 @@
 
 ---
 
+## Live Demo
+
+Explore the deployed **NOIRÉ** e-commerce storefront online—browse all 50 curated products across 6 departments, test live search, collection filters, sorting, product detail galleries, wishlist saving, and the interactive shopping bag experience:
+
+**[Visit NOIRÉ Live Website](https://noire-ecommerce-six.vercel.app/)**
+
+---
+
 ## Project Overview
 
 **NOIRÉ** is a fictional luxury fashion and lifestyle e-commerce storefront designed with an editorial, quiet-luxury aesthetic. Inspired by international design studios and minimalist fashion houses, the application pairs generous whitespace and large-format photography with disciplined typography (`Cormorant Garamond` serif headings and `Inter` body text) over a warm ivory (`#F7F5F0`), charcoal (`#171717`), muted taupe (`#6E6A63`), dark olive (`#4A4E3B`), and muted bronze (`#8B7355`) palette.
