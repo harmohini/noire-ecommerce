@@ -209,3 +209,4 @@ _Screenshot placeholder — Mobile Storefront & Navigation Drawer (`375px`)_
 ## License
 
 This repository is marked `"private": true` in [package.json](./package.json) and **no open-source license has been selected**. All brand assets, copy, and source code remain proprietary unless a license file (`LICENSE`) is explicitly added by the repository owner.
+
